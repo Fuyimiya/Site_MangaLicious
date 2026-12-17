@@ -24,7 +24,7 @@ Site de mangás desenvolvido em PHP, com páginas de cadastro, login e área adm
 
 ## O que é
 
-Projeto de um site de mangás, desenvolvido em PHP, reunido na pasta `site_MangaLicious/` deste repositório.
+Projeto de um site de mangás, desenvolvido em PHP, reunido na pasta `MangaLicious/` deste repositório.
 
 ## O que faz
 
