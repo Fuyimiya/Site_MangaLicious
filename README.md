@@ -1,41 +1,25 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
 </p>
 
-<h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
-
-<p align="center">
-  <strong>Sonhe. Crie. Evolua.</strong><br />
-  <em>夢みて、創って、進化する。</em>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" />
-  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-FF2E9A?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
-</p>
-
-<p align="center"><strong>🎌 Site_MangaLicious</strong></p>
-
----
-
-# Site_MangaLicious
+# 📚 Site_MangaLicious
 
 Site de mangás desenvolvido em PHP, com páginas de cadastro, login e área administrativa.
 
-## O que é
+## 💜 O que tem aqui
 
-Projeto de um site de mangás, desenvolvido em PHP, reunido na pasta `MangaLicious/` deste repositório.
+- Páginas de cadastro e login de usuários
+- Área administrativa
+- Estrutura de site de mangás em PHP
 
-## O que faz
-
-- Páginas de cadastro de usuários.
-- Página de login.
-- Área administrativa.
-
-## Tecnologias
+## 🛠️ Tecnologias
 
 - PHP
+- HTML
+- CSS
 
----
+## 👤 Autor
 
-<p align="center"><em>🖤💜 <strong>FUJIMIYA</strong> — Sonhe. Crie. Evolua. 💜🖤</em></p>
+**Josué Rodrigues dos Santos**
+
+<p align="center"><em>💜 Sonhe. Crie. Evolua. 🩷</em></p>
